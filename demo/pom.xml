@@ -25,6 +25,7 @@
             <version>4.25.0</version>
         </dependency>
 
+<<<<<<< HEAD
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
@@ -40,13 +41,44 @@
 
     </dependencies>
 
+=======
+        <!-- TestNG Dependency -->
+        
+<!-- TestNG Dependency -->
+<dependency>
+    <groupId>org.testng</groupId>
+    <artifactId>testng</artifactId>
+    <version>7.10.2</version>
+</dependency>
+
+
+        <dependency>
+            <groupId>io.rest-assured</groupId>
+            <artifactId>rest-assured</artifactId>
+            <version>5.5.0</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.2</version>
+</dependency>
+
+    </dependencies>
+
+    <!-- Build Configuration -->
+>>>>>>> 38ed101 (first commit)
     <build>
         <plugins>
 
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
+<<<<<<< HEAD
                 <version>3.13.0</version>
+=======
+                <version>3.14.1</version>
+>>>>>>> 38ed101 (first commit)
             </plugin>
 
             <plugin>

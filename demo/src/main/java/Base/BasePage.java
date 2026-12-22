@@ -19,6 +19,7 @@ public class BasePage {
         WebElement element = driver.findElement(locator);
         element.clear();
         element.sendKeys(text);
+    //ddfgssfffg
     }
 }
 

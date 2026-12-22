@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T13:02:11 IST" name="Surefire suite" finished-at="2026-12-01T13:05:07 IST" duration-ms="176273">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T13:02:11 IST" name="Surefire test" finished-at="2026-12-01T13:05:07 IST" duration-ms="176273">
+      <class name="Api.ApiTest">
+        <test-method signature="getStoreInventory()[pri:0, instance:Api.ApiTest@157632c9]" started-at="2026-12-01T13:02:11 IST" name="getStoreInventory" finished-at="2026-12-01T13:02:17 IST" duration-ms="6169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getStoreInventory -->
+      </class> <!-- Api.ApiTest -->
+      <class name="loginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:loginTest@4de5031f]" started-at="2026-12-01T13:02:17 IST" name="setUp" finished-at="2026-12-01T13:02:32 IST" duration-ms="15140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="editLogin()[pri:0, instance:loginTest@4de5031f]" started-at="2026-12-01T13:02:32 IST" name="editLogin" finished-at="2026-12-01T13:03:44 IST" duration-ms="71448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:loginTest@4de5031f]" started-at="2026-12-01T13:03:44 IST" name="tearDown" finished-at="2026-12-01T13:03:51 IST" duration-ms="7599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:loginTest@4de5031f]" started-at="2026-12-01T13:03:52 IST" name="setUp" finished-at="2026-12-01T13:04:08 IST" duration-ms="16748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userLogin()[pri:0, instance:loginTest@4de5031f]" started-at="2026-12-01T13:04:08 IST" name="userLogin" finished-at="2026-12-01T13:04:48 IST" duration-ms="39650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:loginTest@4de5031f]" started-at="2026-12-01T13:04:48 IST" name="tearDown" finished-at="2026-12-01T13:05:07 IST" duration-ms="19250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- loginTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
